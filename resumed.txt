@@ -1,0 +1,5 @@
+  mCurrentFocus=Window{c83abea u0 com.google.android.packageinstaller/com.android.packageinstaller.PackageInstallerActivity}
+    topResumedActivity=ActivityRecord{13767f1 u0 lt.strikkz.yuriytv/.MainActivity t8}
+  ResumedActivity: ActivityRecord{13767f1 u0 lt.strikkz.yuriytv/.MainActivity t8}
+      topResumedActivity=ActivityRecord{a42137b u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
+  ResumedActivity: ActivityRecord{a42137b u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}

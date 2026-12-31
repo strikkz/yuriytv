@@ -1,0 +1,132 @@
+61 of 131 channels answer
+OK   Основные | Первый канал | - 31.148.48.15, + streaming.thestream.cyou, - edge1.1internet.tv
+OK   Основные | Россия 1 | - 176.118.197.101, + live.smotrim.ru, + live-gtrk.smotrim.ru, + stream.smotrim.ru, + stream.smotrim.ru, + stream.smotrim.ru, + stream.smotrim.ru, + stream.smotrim.ru, + stream.smotrim.ru, + stream.smotrim.ru, + stream.smotrim.ru, + stream.smotrim.ru
+OK   Основные | НТВ | + bl.rutube.ru, - 176.118.197.101, - ott-cdn.ucom.am, + cdn.ntv.ru, + cdn.ntv.ru, + cdn.ntv.ru, + cdn.ntv.ru
+OK   Основные | Пятый канал | - streaming.televizor-24-tochka.ru, + cdn4.skygo.mn
+OK   Основные | Россия К (Культура) | + live.smotrim.ru, - streaming.televizor-24-tochka.ru, + stream.smotrim.ru, + stream.smotrim.ru, + stream.smotrim.ru
+DEAD Основные | ОТР | - 31.148.48.15, - streaming.televizor-24-tochka.ru
+OK   Основные | ТВ Центр | + fs.uplink.kz, - ott-cdn.ucom.am
+DEAD Основные | РЕН ТВ | - 31.148.48.15, - streaming.televizor-24-tochka.ru
+DEAD Основные | СТС | - 176.118.197.101, - ott-cdn.ucom.am
+DEAD Основные | ТНТ | - 45.153.24.78, - 176.118.197.101, - ott-cdn.ucom.am
+DEAD Основные | Домашний | - streaming.televizor-24-tochka.ru, - ott-cdn.ucom.am
+DEAD Основные | ТВ-3 | - 176.118.197.101, - streaming.televizor-24-tochka.ru
+OK   Основные | Пятница! | + vod.tuva.ru, - streaming.televizor-24-tochka.ru
+OK   Основные | Звезда | - 51.158.144.33:2021, + tvzvezda.bonus-tv.ru, + tvchannelstream1.tvzvezda.ru
+OK   Основные | Мир | + hls.mirtv.cdnvideo.ru, + cdn4.skygo.mn, - hls.mirtv.cdnvideo.ru, - 31.148.48.15, - hls.mirtv.cdnvideo.ru
+OK   Основные | Спас | + tvspas.mediacdn.ru, - spas.mediacdn.ru
+DEAD Основные | ТНТ4 | - 176.118.197.101
+OK   Основные | Че | - 31.148.48.15, + cdn4.skygo.mn
+OK   Основные | Суббота! | + bl.rutube.ru
+OK   Основные | Ю | + bl.rutube.ru, - strm.yandex.ru
+OK   Основные | СТС Love | + cdn4.skygo.mn
+DEAD Основные | 2x2 | - 176.118.197.101
+OK   Основные | РТР-Планета | + stream.smotrim.ru, + stream.smotrim.ru, + stream.smotrim.ru, - a3569455801-s26881.cdn.ngenix.net, - player.smotrim.ru, + streaming.televizor-24-tochka.ru
+DEAD Основные | Беларусь 1 | - ngtrk.dc.beltelecom.by, - ngtrk.dc.beltelecom.by, - edge55.dc.beltelecom.by
+DEAD Основные | Беларусь 2 | - ngtrk.dc.beltelecom.by, - edge55.dc.beltelecom.by
+DEAD Основные | Беларусь 3 | - ngtrk.dc.beltelecom.by, - edge55.dc.beltelecom.by
+OK   Основные | Беларусь 24 | - ngtrk.dc.beltelecom.by, + ott-7.sevstar.net, - edge55.dc.beltelecom.by
+DEAD Основные | ОНТ | - ngtrk.dc.beltelecom.by
+OK   Основные | СТВ (Беларусь) | + ctv.dc.beltelecom.by, + 86.57.147.236
+OK   Основные | 9 канал (Израиль) | + contact.gostreaming.tv
+OK   Новости | Россия 24 | + stream.smotrim.ru, - 77.232.131.211, - vgtrkregion-reg.cdnvideo.ru, - vgtrkregion-reg.cdnvideo.ru
+OK   Новости | Мир 24 | + hls.mirtv.cdnvideo.ru
+OK   Новости | РБК | + online-video.rbc.ru, - 92.50.128.180
+OK   Новости | Известия | + igi-hls.cdnvideo.ru
+OK   Новости | Euronews | + cdn-euronews.akamaized.net
+OK   Новости | RTVI | + amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv, + shift03.isp.bg
+OK   Новости | Настоящее время | + rfe-ingest.akamaized.net
+OK   Новости | Дождь | + wl.tvrain.tv
+OK   Новости | FreeДом | + dash4.antik.sk
+OK   Новости | 360 Новости | + edge-tv-ll.facecast.io, + live-vgtrksmotrim.cdnvideo.ru
+OK   Новости | CGTN на русском | + russian-liveali.cgtn.com, - news.cgtn.com
+OK   Познавательные | Discovery Channel | + 217.113.17.129
+DEAD Познавательные | National Geographic | - dtv.vol.net.ua
+DEAD Познавательные | Nat Geo Wild | - 178.76.68.60:7442
+DEAD Познавательные | Моя Планета | - 31.148.48.15
+DEAD Познавательные | Живая Планета | - 31.148.48.15
+DEAD Познавательные | Наука | - 31.148.48.15
+DEAD Познавательные | История | - 31.148.48.15
+DEAD Познавательные | 365 дней ТВ | - 31.148.48.15
+DEAD Познавательные | Доктор | - 31.148.48.15
+OK   Познавательные | Время | + cdn4.skygo.mn
+DEAD Познавательные | Ностальгия | - 176.118.197.101
+DEAD Познавательные | Zoo TV | - 31.148.48.15
+DEAD Познавательные | Кто есть кто | - 31.148.48.15
+OK   Познавательные | Охота и рыбалка | + 185.121.1.163:8083
+DEAD Познавательные | Поехали! | - 31.148.48.15
+DEAD Познавательные | Телепутешествия | - 31.148.48.15
+OK   Познавательные | Смотрим. Факты | + stream.smotrim.ru
+OK   Познавательные | RT Док | + rt-doc.rttv.com, + hls.rt.com
+OK   Познавательные | Вкус | + 178.134.1.158:8081
+DEAD Познавательные | Travel+Adventure | - 31.148.48.15, - 77.232.131.211
+DEAD Познавательные | .sci-fi | - 31.148.48.15
+DEAD Познавательные | Bilim Ilim | - gohoski.fvds.ru:3000
+OK   Познавательные | Chasse & Peche | + r.eu.cdn-redge.media
+DEAD Познавательные | DocuBox Russia | - 194.213.121.1:4321
+DEAD Познавательные | English Class | - 31.148.48.15
+OK   Познавательные | Nano | + 185.23.80.23:8080
+DEAD Познавательные | Nasha Tema | - fonbet.mediacdn.ru
+OK   Познавательные | RTG int. | + 213.91.179.28:8000
+DEAD Познавательные | RTG TV | - 31.148.48.15
+DEAD Познавательные | TERRA | - 31.148.48.15
+OK   Познавательные | The Explorers | + sofast-yupptv.vgcdn.net
+OK   Познавательные | TLC | + 217.113.17.129
+DEAD Спорт | Матч ТВ | - streaming.televizor-24-tochka.ru
+OK   Спорт | Матч! Премьер | + 185.23.80.23:8080
+DEAD Спорт | Матч! Арена | - 31.148.48.15
+DEAD Спорт | Матч! Игра | - 31.148.48.15
+DEAD Спорт | Матч! Боец | - 31.148.48.15
+DEAD Спорт | Матч! Страна | - 31.148.48.15
+DEAD Спорт | Матч! Планета | - 212.0.211.102:9999
+OK   Спорт | Матч! Ultra | + 45.132.87.69:8080
+DEAD Спорт | Бокс ТВ | - 31.148.48.15
+DEAD Спорт | КХЛ | - 31.148.48.15
+DEAD Спорт | Беларусь 5 | - ngtrk.dc.beltelecom.by, - edge59.dc.beltelecom.by, - edge55.dc.beltelecom.by, - edge55.dc.beltelecom.by
+DEAD Спорт | Русский Экстрим | - 31.148.48.15
+DEAD Спорт | Старт Триумф | - bl.webcaster.pro
+OK   Спорт | Спортивный | + live-3.otcnet.ru
+DEAD Спорт | Волейбол | - fonbet.mediacdn.ru
+DEAD Спорт | Авто Плюс | - 31.148.48.15
+OK   Спорт | Eurosport 1 Russia | + s7.iptv-24.net
+OK   Спорт | Eurosport 2 Russia | + s7.iptv-24.net
+DEAD Спорт | Extreme Sports Channel | - 46.32.176.50
+DEAD Спорт | FightBox Rossiya | - 194.213.121.1:4321
+DEAD Спорт | FON TV | - fonstreams.mediacdn.ru
+OK   Спорт | MMA-TV.com | + streams2.sofast.tv
+DEAD Спорт | Vital Drive | - autopilot.catcast.tv
+OK   Детям | Карусель | + stream.russian-tv.com, - streaming102.interskytech.com, + 185.37.150.46
+DEAD Детям | Мульт | - 31.148.48.15
+DEAD Детям | СТС Kids | - 31.148.48.15
+DEAD Детям | О! | - 88.212.15.50
+DEAD Детям | Солнце | - 31.148.48.15
+DEAD Детям | Мультиландия | - 31.148.48.15
+DEAD Детям | Мульт и музыка | - 31.148.48.15
+DEAD Детям | Рыжий | - 31.148.48.15
+DEAD Детям | TiJi | - live-3.otcnet.ru
+DEAD Детям | Gulli Girl | - live-3.otcnet.ru
+DEAD Музыка | Муз-ТВ | - 46.32.176.50, - streaming102.interskytech.com
+OK   Музыка | RU.TV | + bl.rutube.ru
+DEAD Музыка | Европа Плюс ТВ | - 31.148.48.15
+DEAD Музыка | Музыка Первого | - 88.212.15.50
+OK   Музыка | Шансон ТВ | + catchup.videoline.ru
+OK   Музыка | BRIDGE | + 58.147.140.106:8000
+DEAD Литва | LRT televizija | - stream-syncwords.lrt.lt, - stream.mcquack.net
+DEAD Литва | LRT Plius | - stream-live.lrt.lt, - stream.mcquack.net
+OK   Литва | LRT Lituanica | + stream-live.lrt.lt
+DEAD Литва | LNK | - stream.mcquack.net
+DEAD Литва | TV3 | - stream.mcquack.net
+DEAD Литва | BTV | - stream.mcquack.net
+DEAD Литва | TV6 | - stream.mcquack.net
+DEAD Литва | TV8 | - stream.mcquack.net
+OK   Литва | TV1 | + lnk5511.bstrm.net
+OK   Литва | Info TV | + lnk5511.bstrm.net
+OK   Литва | 2TV | + lnk5511.bstrm.net
+OK   Литва | Lietuvos rytas TV | + live.lietuvosryto.tv
+OK   Литва | Delfi TV | + s1.dcdn.lt
+DEAD Литва | KidZone Max | - v4-pan-n79-cdn-01.live.cdn.cgates.lt
+OK   Литва | LRT Klasika | + stream-live.lrt.lt
+OK   Литва | LRT Opus | + stream-live.lrt.lt
+OK   Литва | LRT Radijas | + stream-live.lrt.lt
+OK   Литва | M-1 | + m-1.data.lt
+OK   Литва | Power Hit Radio | + cdnlb.tvplayhome.lt

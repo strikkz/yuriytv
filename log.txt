@@ -1,0 +1,200 @@
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.r.c(PG:1)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.n.e(PG:1)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.n.hh(PG:2)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.cd.g.a.f.e(PG:2)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:1012)
+12-31 21:35:57.629  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-31 21:35:57.945  1403  3935 I FontLog : Package lt.strikkz.yuriytv has no metadata [CONTEXT service_id=132 ]
+12-31 21:35:57.950  1455  3295 I BlockstoreStorage: Clearing Blockstore Data for package lt.strikkz.yuriytv [CONTEXT service_id=258 ]
+12-31 21:36:09.912  5385  5385 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: Exception in upload method
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:17)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.cd.g.a.f.e(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:1012)
+12-31 21:36:12.715  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-31 21:36:16.698  3267  3373 D strikkz.yuriytv: PlayerBase::PlayerBase()
+12-31 21:36:16.806  3267  3362 I cr_MediaCodecBridge: create MediaCodec video decoder, mime video/avc
+12-31 21:36:17.781   522  2810 I MediaFocusControl: requestAudioFocus() from uid/pid 10192/3267 AA=USAGE_MEDIA/CONTENT_TYPE_UNKNOWN clientId=android.media.AudioManager@f26dcbcorg.chromium.content.browser.AudioFocusDelegate@357445 callingPack=lt.strikkz.yuriytv req=1 flags=0x0 sdk=34
+12-31 21:36:18.209  4697  4834 I cr_CronetLibraryLoader: Cronet version: 113.0.5672.51, arch: x86_64
+12-31 21:36:19.006  4697  5690 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@43e5c38
+12-31 21:36:30.803  3267  3362 W cr_MediaCodecBridge: Releasing: c2.goldfish.h264.decoder
+12-31 21:36:30.831  3267  3362 W cr_MediaCodecBridge: Codec released
+12-31 21:36:30.843   522  1750 I MediaFocusControl: abandonAudioFocus() from uid/pid 10192/3267 clientId=android.media.AudioManager@f26dcbcorg.chromium.content.browser.AudioFocusDelegate@357445
+12-31 21:36:33.555  3267  3362 I cr_MediaCodecBridge: create MediaCodec video decoder, mime video/avc
+12-31 21:36:33.570  3267  3373 D strikkz.yuriytv: PlayerBase::PlayerBase()
+12-31 21:36:34.268   522  2158 I MediaFocusControl: requestAudioFocus() from uid/pid 10192/3267 AA=USAGE_MEDIA/CONTENT_TYPE_UNKNOWN clientId=android.media.AudioManager@f26dcbcorg.chromium.content.browser.AudioFocusDelegate@357445 callingPack=lt.strikkz.yuriytv req=1 flags=0x0 sdk=34
+12-31 21:36:38.030  5849  5877 I cr_CronetLibraryLoader: Cronet version: 113.0.5672.51, arch: x86_64
+12-31 21:36:44.431  4697  4834 D cevx    : Starting download: https://c.tenor.com/L-cr_zEMUKIAAAAk/tenor.gif
+12-31 21:36:44.431  4697  4834 V cevx    : Is http uri, downloading (uri: https://c.tenor.com/L-cr_zEMUKIAAAAk/tenor.gif)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: Exception in upload method
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:17)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.cd.g.a.f.e(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:1012)
+12-31 21:36:49.650  1687  2298 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-31 21:37:00.745  3267  3274 I strikkz.yuriytv: Background concurrent copying GC freed 65763(3105KB) AllocSpace objects, 223(6868KB) LOS objects, 49% free, 6293KB/12MB, paused 32us,15us total 184.826ms
+12-31 21:37:05.411  3267  3362 W cr_MediaCodecBridge: Releasing: c2.goldfish.h264.decoder
+12-31 21:37:05.427  3267  3362 W cr_MediaCodecBridge: Codec released
+12-31 21:37:05.466   522  1737 I MediaFocusControl: abandonAudioFocus() from uid/pid 10192/3267 clientId=android.media.AudioManager@f26dcbcorg.chromium.content.browser.AudioFocusDelegate@357445
+12-31 21:37:09.036  3267  3362 I cr_MediaCodecBridge: create MediaCodec video decoder, mime video/avc
+12-31 21:37:10.904   522  2804 I MediaFocusControl: requestAudioFocus() from uid/pid 10192/3267 AA=USAGE_MEDIA/CONTENT_TYPE_UNKNOWN clientId=android.media.AudioManager@f26dcbcorg.chromium.content.browser.AudioFocusDelegate@357445 callingPack=lt.strikkz.yuriytv req=1 flags=0x0 sdk=34
+12-31 21:37:35.057   522  1633 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=content://lt.strikkz.yuriytv.update/... typ=application/vnd.android.package-archive flg=0x1 cmp=com.google.android.packageinstaller/com.android.packageinstaller.InstallStart} with LAUNCH_MULTIPLE from uid 10192 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-31 21:37:35.068   823   855 V WindowManagerShell: Transition requested: android.os.BinderProxy@c1d1e8a TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=lt.strikkz.yuriytv/.MainActivity } baseActivity=ComponentInfo{lt.strikkz.yuriytv/lt.strikkz.yuriytv.MainActivity} topActivity=ComponentInfo{com.google.android.packageinstaller/com.android.packageinstaller.InstallStart} origActivity=null realActivity=ComponentInfo{lt.strikkz.yuriytv/lt.strikkz.yuriytv.MainActivity} numActivities=2 lastActiveTime=141828 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@703cfb} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{780a118 com.android.packageinstaller.InstallStart} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-31 21:37:35.261   522  1633 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW dat=content://lt.strikkz.yuriytv.update/... typ=application/vnd.android.package-archive flg=0x2000001 cmp=com.google.android.packageinstaller/com.android.packageinstaller.InstallStaging (has extras)} with LAUNCH_MULTIPLE from uid 10094 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-31 21:37:37.089   522   539 V WindowManager: Sent Transition #8 createdAt=12-31 21:37:34.964 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=lt.strikkz.yuriytv/.MainActivity } baseActivity=ComponentInfo{lt.strikkz.yuriytv/lt.strikkz.yuriytv.MainActivity} topActivity=ComponentInfo{com.google.android.packageinstaller/com.android.packageinstaller.InstallStart} origActivity=null realActivity=ComponentInfo{lt.strikkz.yuriytv/lt.strikkz.yuriytv.MainActivity} numActivities=2 lastActiveTime=141828 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{cfb86bd Task{ba8dfd6 #8 type=standard A=10192:lt.strikkz.yuriytv}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{944d0c0 com.android.packageinstaller.InstallStart} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-31 21:37:49.811   522   899 I ImeTracker: lt.strikkz.yuriytv:be33e504: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-31 21:37:49.811   522   899 I ImeTracker: lt.strikkz.yuriytv:be33e504: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-31 21:37:49.880  1513  1513 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=lt.strikkz.yuriytv fieldId=0 fieldName=null extras=null}, false)
+12-31 21:37:53.974   823   855 V WindowManagerShell: Transition requested: android.os.BinderProxy@f7457e4 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=lt.strikkz.yuriytv/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{lt.strikkz.yuriytv/lt.strikkz.yuriytv.MainActivity} numActivities=0 lastActiveTime=156405 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@5a9144d} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-31 21:37:55.543   522   539 V WindowManager: Sent Transition #11 createdAt=12-31 21:37:53.972 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=lt.strikkz.yuriytv/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{lt.strikkz.yuriytv/lt.strikkz.yuriytv.MainActivity} numActivities=0 lastActiveTime=156405 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{cfb86bd Task{ba8dfd6 #8 type=standard A=10192:lt.strikkz.yuriytv}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-31 21:37:55.543   522   539 V WindowManager:     info={id=11 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{2d0d6d3 Task{6c48be #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xe237480 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0},{WCT{RemoteToken{cfb86bd Task{ba8dfd6 #8 type=standard A=10192:lt.strikkz.yuriytv}}} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0x68ed067 sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{12445ad token=android.os.Binder@d953a8a})/@0x3d1518f sb=Rect(0, 0 - 1920, 1080) eb=Rect(0, 0 - 1920, 1080) d=0}]}
+12-31 21:37:56.551  3267  3274 I strikkz.yuriytv: Background concurrent copying GC freed 32702(1593KB) AllocSpace objects, 132(4560KB) LOS objects, 49% free, 4917KB/9835KB, paused 21us,47us total 127.148ms
+12-31 21:37:56.611  3267  3267 W cr_AwContents: WebView.destroy() called while WebView is still attached to window.
+12-31 21:37:56.629  3267  3362 W cr_MediaCodecBridge: Releasing: c2.goldfish.h264.decoder
+12-31 21:37:56.634   522   891 D CoreBackPreview: Window{e35e6c2 u0 lt.strikkz.yuriytv/lt.strikkz.yuriytv.MainActivity}: Setting back callback null
+12-31 21:37:56.643  3267  3362 W cr_MediaCodecBridge: Codec released
+12-31 21:37:56.643   522  1654 W InputManager-JNI: Input channel object 'e35e6c2 lt.strikkz.yuriytv/lt.strikkz.yuriytv.MainActivity (client)' was disposed without first being removed with the input manager!
+12-31 21:37:56.676   522  2804 I MediaFocusControl: abandonAudioFocus() from uid/pid 10192/3267 clientId=android.media.AudioManager@f26dcbcorg.chromium.content.browser.AudioFocusDelegate@357445
+12-31 21:37:56.767   522  1792 I ActivityManager: Killing 3396:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i0 (adj 0): isolated not needed
