@@ -1,3 +1,4 @@
 - Channels open faster: streams that do not answer are found earlier and skipped.
 - No subtitles over the picture unless the broadcast has them built in.
 - A plain black screen instead of the grey play icon.
+- Dark channel logos (LRT, Delfi, NTV) are now readable.
