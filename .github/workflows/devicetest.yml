@@ -1,0 +1,56 @@
+# Runs the app on an emulator and checks which streams answer (push to the "devtest" branch).
+name: Device test
+
+on:
+  push:
+    branches: [ devtest ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.9' }
+      - name: Check streams
+        run: |
+          mkdir -p out cls
+          node tools/streams.js list
+          javac -d cls tools/StreamCheck.java app/src/main/java/lt/strikkz/yuriytv/Relay.java
+          java -cp cls lt.strikkz.yuriytv.StreamCheck streams.tsv > alive.txt
+          node tools/streams.js report > out/streams.txt
+          head -1 out/streams.txt
+      - name: Build
+        run: gradle :app:assembleRelease --no-daemon
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim
+          disable-animations: true
+          script: ./tools/device.sh
+      - name: Save results on the "testresults" branch
+        if: always()
+        run: |
+          cp -r out /tmp/res
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan testresults
+          git rm -rfq . || true
+          cp -r /tmp/res/. .
+          git add *.png *.txt
+          git commit -qm "Device test ${{ github.run_number }}"
+          git push -f origin testresults
