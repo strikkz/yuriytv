@@ -48,21 +48,25 @@ async function checkStreams(byHand) {
   try {
     const r = await fetch('/probe?k=' + TOKEN, { method: 'POST', body: list.map(s => [s.u, s.r, s.a].join('\t')).join('\n') });
     const reader = r.body.getReader(), dec = new TextDecoder();
-    const results = [];
-    let rest = '';
+    const early = [];
+    let rest = '', online = false;
+    // If nothing at all answers, the internet is down rather than every channel: results count from the first success.
+    const take = (s, ok) => {
+      done++;
+      if (ok) online = true;
+      early.push([s, ok]);
+      if (online) early.splice(0).forEach(([x, y]) => { if (!curStream || x.u !== curStream.u) mark(x, y); });
+    };
     for (;;) {
       const x = await reader.read();
       if (x.done) break;
       const lines = (rest + dec.decode(x.value, { stream: true })).split('\n');
       rest = lines.pop();
-      lines.forEach(l => { const [i, ok] = l.split(' '); if (list[i]) { results.push([list[i], ok === '1']); done++; } });
+      lines.forEach(l => { const [i, ok] = l.split(' '); if (list[i]) take(list[i], ok === '1'); });
       say();
+      paintDead();
     }
-    // If nothing at all answers, the internet is down rather than every channel.
-    if (results.some(x => x[1])) {
-      results.forEach(([s, ok]) => { if (!curStream || s.u !== curStream.u) mark(s, ok); });
-      saveHealth();
-    }
+    if (online) saveHealth();
   } catch (e) { /* checked again next time */ }
   checking = false;
   paintDead();
@@ -232,6 +236,7 @@ function tryStream(c, list, k, dir) {
     return;
   }
   const s = list[k];
+  if (k === 0 || works(s) !== 0 || list.every(x => works(x) === 0)) { /* worth trying */ } else { tryStream(c, list, k + 1, dir); return; }
   let started = false, repairs = 0;
   curStream = s;
   streamUi();
@@ -250,14 +255,14 @@ function tryStream(c, list, k, dir) {
   guard(14000);
   if (isDash(s)) startDash(s, live, next);
   else if (window.Hls && Hls.isSupported()) {
-    hls = new Hls({ maxBufferLength: 20, backBufferLength: 20, manifestLoadingTimeOut: 12000 });
+    hls = new Hls({ maxBufferLength: 20, backBufferLength: 20, enableWebVTT: false, enableIMSC1: false, enableCEA708Captions: false, manifestLoadingTimeOut: 12000 });
     hls.on(Hls.Events.ERROR, (e, d) => {
       if (!d.fatal || !live()) return;
       if (repairs++ < 3 && d.type === Hls.ErrorTypes.MEDIA_ERROR) hls.recoverMediaError();
       else if (started && repairs < 3) hls.startLoad();
       else next();
     });
-    hls.on(Hls.Events.MANIFEST_PARSED, () => { if (live()) start(); });
+    hls.on(Hls.Events.MANIFEST_PARSED, () => { if (live()) { hls.subtitleDisplay = false; start(); } });
     hls.loadSource(relay(s));
     hls.attachMedia(v);
   } else { v.src = relay(s); start(); }
