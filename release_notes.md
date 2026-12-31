@@ -1,0 +1,6 @@
+- New channel selection by permanent catalogue ids: channels that disappeared after renaming are back (Karusel, Domashniy, TV-3, RBK, ONT, Channel 9), more national and kids channels.
+- TV1, Info TV and 2TV: streams in the DASH format now play.
+- Channels that need special request headers now open on the TV as well.
+- Streams are checked at start; channels that do not answer are dimmed and skipped.
+- A stream that hangs or breaks while watching is replaced automatically.
+- Larger tiles, logos through a fallback route, in-app updates.

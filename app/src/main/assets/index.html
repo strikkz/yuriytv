@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>ЮрийТВ</title>
+<style>
+/* A TV screen is about 960 x 540 page pixels: sections on the left, small preview and controls above the channel tiles. */
+:root{--bg:#0f1216;--panel:#171b21;--panel2:#1f252d;--fg:#e8ecf1;--muted:#93a0af;--accent:#ffb020;color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font:15px/1.35 Roboto,"Segoe UI",system-ui,sans-serif;padding:0 20px;overflow-x:hidden}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+header{display:flex;gap:12px;align-items:center;padding:10px 0 8px}
+h1{margin:0;font-size:22px}
+h1 span{color:var(--accent)}
+.status{color:var(--muted);font-size:13px;margin-left:auto}
+.wrap{display:grid;grid-template-columns:158px minmax(0,1fr);gap:14px;padding-bottom:24px}
+h2{font-size:12px;letter-spacing:.06em;color:var(--muted);margin:4px 0 2px;font-weight:600}
+aside,.lists{display:flex;flex-direction:column;gap:6px}
+.btn,.pl,.ch,.rc,input{background:var(--panel);border:2px solid transparent;border-radius:8px}
+.pl{padding:7px 12px;text-align:left}
+.pl.on{background:var(--panel2);border-color:var(--accent)}
+.btn.new{background:var(--accent);color:#1a1205;font-weight:600}
+.hint{color:var(--muted);font-size:12px;margin-top:4px}
+main{min-width:0;display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr);grid-template-areas:"pl ctrl" "pl head" "grid grid";gap:8px 12px;align-content:start}
+.player{grid-area:pl;position:relative;background:#000;border-radius:10px;overflow:hidden;aspect-ratio:16/9;width:100%}
+video{width:100%;height:100%;display:block;background:#000}
+.osd{position:absolute;left:0;right:0;top:0;padding:6px 10px;font-size:13px;background:linear-gradient(#000c,#0000);font-weight:600;transition:opacity .4s}
+.osd small{display:block;color:#ccc;font-weight:400}
+.load{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:12px;text-align:center;background:#000b;z-index:3}
+.load b{font-size:16px;font-weight:600}
+.load small{font-size:13px;color:#c9d1db}
+.spin{width:30px;height:30px;border:4px solid #ffffff33;border-top-color:var(--accent);border-radius:50%;animation:sp .9s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.mute{position:absolute;top:8px;right:8px;background:#000b;border-radius:8px;padding:4px 8px;font-size:12px;z-index:4}
+.ctrl{grid-area:ctrl;display:flex;gap:6px;flex-wrap:wrap;align-self:start}
+.btn{background:var(--panel2);padding:7px 12px;white-space:nowrap}
+.btn:disabled{opacity:.35}
+.btn.main{background:var(--accent);color:#1a1205;font-weight:600}
+.sinfo{align-self:center;color:var(--muted);font-size:14px;white-space:nowrap}
+.head{grid-area:head;align-self:end;display:flex;gap:10px;align-items:center}
+.head h2{white-space:nowrap}
+input{border-color:var(--panel2);padding:8px 12px;width:100%;min-width:0}
+.grid{grid-area:grid;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.ch{display:flex;gap:10px;align-items:center;padding:8px 10px;min-height:54px;text-align:left;min-width:0;scroll-margin:70px}
+.ch img,.ch .ph,.rc img,.rc .ph{width:52px;height:36px;object-fit:contain;flex:none;border-radius:4px;background:#ffffff14}
+.ph{display:grid;place-items:center;color:var(--muted);font-size:14px}
+.ch span{min-width:0;font-size:15px;line-height:1.2;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
+.ch.playing{border-color:var(--accent)}
+.ch.dead img,.ch.dead .ph,.ch.dead span{opacity:.35}
+.ch i{margin-left:auto;color:var(--accent);flex:none;font-style:normal}
+:focus{outline:3px solid var(--accent);outline-offset:2px}
+.empty{color:var(--muted);padding:16px 4px;grid-column:1/-1}
+/* full screen */
+body.full{overflow:hidden}
+body.full .player{position:fixed;inset:0;z-index:50;width:100vw;height:100vh;aspect-ratio:auto;border-radius:0}
+body.full .osd{font-size:26px;padding:22px 32px 40px}
+body.full .osd small{font-size:16px;margin-top:4px}
+body.full:not(.osdon) .osd,body.panel .osd{opacity:0}
+body.full .load b{font-size:32px}
+body.full .load small{font-size:19px}
+body.full .spin{width:56px;height:56px}
+body.full .mute{font-size:17px;top:20px;right:24px}
+.recent{position:absolute;top:0;bottom:0;left:0;width:400px;background:#0f1216f0;z-index:5;display:flex;flex-direction:column;padding:20px;gap:6px;overflow:auto}
+.srow{display:flex;gap:8px;justify-content:space-between;margin-bottom:8px}
+.srow .sinfo{color:var(--fg);font-size:15px}
+.rc{display:flex;gap:10px;align-items:center;padding:6px 10px;text-align:left;font-size:17px}
+.rc span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rc em{margin-left:auto;font-style:normal;color:var(--accent);font-size:13px;flex:none}
+/* app panel */
+.sheet{position:fixed;inset:0;background:#000a;z-index:60;display:grid;place-items:center}
+.box{background:var(--panel);border-radius:14px;padding:22px 26px;width:560px;max-height:90vh;overflow:auto;display:flex;flex-direction:column;gap:12px}
+.box h3{margin:0;font-size:20px}
+.box p{margin:0;white-space:pre-line;color:#c9d1db}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row .btn{padding:10px 16px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Юрий<span>ТВ</span></h1>
+  <div class="status" id="status">Загрузка…</div>
+  <button class="btn" id="about">⚙ О приложении</button>
+</header>
+<div class="wrap">
+  <aside>
+    <h2>Разделы</h2>
+    <div class="lists" id="lists"></div>
+    <div class="hint">В эфире: ◀▶ или ▲▼ — каналы, OK — последние каналы и выбор потока, «Назад» — к списку.</div>
+  </aside>
+  <main>
+    <div class="player">
+      <video id="v" playsinline></video>
+      <div class="osd" id="osd">Выберите канал</div>
+      <div class="load" id="load" hidden><div class="spin" id="spin"></div><b id="loadT"></b><small id="loadS"></small></div>
+      <div class="mute" id="mute" hidden>🔇 Без звука</div>
+      <div class="recent" id="recent" hidden>
+        <div class="srow"><button class="btn sbtn" data-s="-1">◁ Поток</button><span class="sinfo"></span><button class="btn sbtn" data-s="1">Поток ▷</button></div>
+        <h2>Последние каналы</h2>
+        <div class="lists" id="recentList"></div>
+      </div>
+    </div>
+    <div class="ctrl">
+      <button class="btn" id="prev">◀ Пред.</button>
+      <button class="btn" id="next">След. ▶</button>
+      <button class="btn" id="full">⛶ Весь экран</button>
+      <button class="btn" id="snd">🔊 Звук вкл.</button>
+      <button class="btn" id="fav">☆ В избранное</button>
+      <button class="btn sbtn" data-s="-1">◁</button><span class="sinfo"></span><button class="btn sbtn" data-s="1">▷</button>
+    </div>
+    <div class="head"><h2 id="count">Каналы</h2><input id="q" type="search" placeholder="Поиск канала…" autocomplete="off"></div>
+    <div class="grid" id="grid"></div>
+  </main>
+</div>
+<div class="sheet" id="sheet" hidden>
+  <div class="box" role="dialog" aria-label="О приложении">
+    <h3>ЮрийТВ <span id="ver"></span></h3>
+    <p id="upText" role="status"></p>
+    <div class="row"><button class="btn main" id="upBtn">Проверить обновления</button></div>
+    <p id="chkText"></p>
+    <div class="row"><button class="btn" id="chkBtn">Проверить каналы</button><button class="btn" id="closeBtn">Закрыть</button></div>
+  </div>
+</div>
+<script src="hls.min.js"></script>
+<script src="catalog.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
