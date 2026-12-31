@@ -28,7 +28,7 @@ jobs:
           node tools/streams.js report > out/streams.txt
           head -1 out/streams.txt
       - name: Build
-        run: gradle :app:assembleRelease --no-daemon
+        run: GITHUB_RUN_NUMBER=0 gradle :app:assembleRelease --no-daemon
       - name: Enable KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules

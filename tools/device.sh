@@ -13,8 +13,18 @@ key KEYCODE_DPAD_CENTER 15; shot 2_first
 key KEYCODE_DPAD_RIGHT 15; shot 3_next
 key KEYCODE_DPAD_CENTER 2; shot 4_panel
 key KEYCODE_BACK 2
-key KEYCODE_BACK 45; shot 5_back
-adb shell dumpsys activity activities | grep -E 'ResumedActivity' > out/resumed.txt
+key KEYCODE_BACK 3; shot 5_back
+# Lithuania section, TV1 (DASH)
+adb shell input tap 200 913; sleep 3; shot 6_lt
+adb shell input tap 560 758; sleep 20; shot 7_tv1
+key KEYCODE_BACK 2
+# update from inside the app: this build calls itself 2.0, so the published release is newer
+adb shell appops set lt.strikkz.yuriytv REQUEST_INSTALL_PACKAGES allow
+adb shell input tap 1730 58; sleep 3; shot 8_update
+key KEYCODE_DPAD_CENTER 15; shot 9_installer
+adb shell dumpsys window | grep -E 'mCurrentFocus' > out/resumed.txt
+key KEYCODE_BACK 2; key KEYCODE_BACK 2
+adb shell dumpsys activity activities | grep -E 'ResumedActivity' >> out/resumed.txt
 key KEYCODE_BACK 2
 adb shell dumpsys activity activities | grep -E 'ResumedActivity' >> out/resumed.txt
 adb logcat -d > out/full.txt
