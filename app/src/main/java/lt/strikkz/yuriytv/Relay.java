@@ -51,7 +51,7 @@ class Relay {
     private final Files files;
     private final String token = Long.toHexString(new SecureRandom().nextLong());
     private final ExecutorService pool = Executors.newCachedThreadPool();
-    private final ExecutorService probes = Executors.newFixedThreadPool(8);
+    private final ExecutorService probes = Executors.newFixedThreadPool(24);
     private ServerSocket server;
 
     Relay(Files files) {
@@ -175,7 +175,7 @@ class Relay {
         HttpURLConnection c;
         int status;
         try {
-            c = open(url, ref, ua, range, 10000, 20000);
+            c = open(url, ref, ua, range, 6000, 20000);
             status = c.getResponseCode();
         } catch (Exception e) {
             simple(out, 502, "text/plain", new byte[0]);
@@ -325,7 +325,7 @@ class Relay {
     private static boolean alive(String url, String ref, String ua, int depth) {
         HttpURLConnection c = null;
         try {
-            c = open(url, ref, ua, null, 6000, 8000);
+            c = open(url, ref, ua, null, 5000, 8000);
             if (c.getResponseCode() >= 400) return false;
             BufferedInputStream in = new BufferedInputStream(c.getInputStream(), 8192);
             if (!isHls(in)) {
